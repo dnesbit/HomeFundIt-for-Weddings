@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply text-neutral-900 antialiased;
+    font-feature-settings: 'kern' 1;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold text-neutral-950;
+  }
+
+  button {
+    @apply transition-all duration-200 ease-in-out;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply flex items-center justify-center gap-2;
+    @apply min-h-[44px] px-6 py-3;
+    @apply rounded-button;
+    @apply bg-neutral-950 text-white;
+    @apply font-medium text-body-md;
+    @apply hover:bg-neutral-800 active:bg-neutral-900;
+    @apply transition-all duration-200;
+  }
+
+  .btn-secondary {
+    @apply flex items-center justify-center gap-2;
+    @apply min-h-[44px] px-6 py-3;
+    @apply rounded-button;
+    @apply bg-white text-neutral-950 border border-neutral-300;
+    @apply font-medium text-body-md;
+    @apply hover:border-neutral-400 hover:bg-neutral-50;
+    @apply transition-all duration-200;
+  }
+
+  .btn-accent {
+    @apply flex items-center justify-center gap-2;
+    @apply min-h-[44px] px-6 py-3;
+    @apply rounded-button;
+    @apply bg-primary-500 text-white;
+    @apply font-medium text-body-md;
+    @apply hover:bg-primary-600 active:bg-primary-700;
+    @apply transition-all duration-200;
+  }
+
+  .card {
+    @apply bg-white rounded-card shadow-soft;
+    @apply border border-neutral-100;
+    @apply hover:shadow-medium;
+    @apply transition-shadow duration-300;
+  }
+}
